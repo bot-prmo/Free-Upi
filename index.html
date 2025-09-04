@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free UPI Prize</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="scratch-screen" class="screen active">
+            <div class="card">
+                <h1>FREE UPI</h1>
+                <p>Reveal your prize by tapping the card below.</p>
+                <div id="scratch-card" class="scratch-card">
+                    <div id="prize-amount" class="prize-text"></div>
+                </div>
+                <button id="claim-initial-prize" class="cta-button">Claim Prize</button>
+            </div>
+        </div>
+        <div id="join-screen" class="screen">
+            <div class="card">
+                <h2>You've Won!</h2>
+                <h1 id="final-prize-display" class="prize-amount-large"></h1>
+                <p>Join all channels to enable the claim button!</p>
+                <div id="channel-list" class="channel-grid">
+                    <!-- Channel buttons will be inserted here -->
+                </div>
+                <button id="claim-final-prize" class="cta-button" disabled>Claim <span id="claim-button-amount"></span> UPI</button>
+            </div>
+        </div>
+        <div id="popup-overlay" class="popup-overlay">
+            <div class="popup-card">
+                <h3>Claim Your Reward</h3>
+                <h1 id="popup-prize-amount" class="prize-amount-large"></h1>
+                <p>Enter your UPI Address below to receive the amount.</p>
+                <form id="upi-form">
+                    <input type="text" id="upi-id" placeholder="yourname@upi" required>
+                    <button type="submit" class="cta-button">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
